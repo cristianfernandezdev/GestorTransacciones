@@ -1,0 +1,3 @@
+Error al convertir un numero en la linea: TXN003#INVALID_TIME#CUENTA_01=>CUENTA_03#100.00#SIG_FAIL
+La linea no tiene el formato correcto: ERROR_LINE_X#DATA_NO_VALIDA
+La linea no tiene el formato correcto: TXN007#1738145100000#CUENTA_01=>CUENTA_04#300.00#
